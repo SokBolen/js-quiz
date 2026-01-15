@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Quiz</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script defer src="edit.js"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul id="nav-menu">
+      <li><a href="../play/play.html">Play</a></li>
+      <li class="active"><a href="edits.html">Edits</a></li>
+    </ul>
+  </nav>
+
+  <div id="edit-app">
+    <h2>Edit Quiz Questions</h2>
+
+    <!-- Form to add new questions -->
+    <form id="question-form">
+      <label>Question:</label><br>
+      <input type="text" id="q-title" required style="width: 80%;"><br><br>
+
+      <label>Choice A:</label><br>
+      <input type="text" id="q-A" required><br>
+      <label>Choice B:</label><br>
+      <input type="text" id="q-B" required><br>
+      <label>Choice C:</label><br>
+      <input type="text" id="q-C" required><br>
+      <label>Choice D:</label><br>
+      <input type="text" id="q-D" required><br><br>
+
+      <label>Correct Answer:</label>
+      <select id="q-correct" required>
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+        <option value="D">D</option>
+      </select><br><br>
+
+      <button type="submit">Add Question</button>
+    </form>
+
+    <h3>Existing Questions:</h3>
+    <ul id="question-list"></ul>
+  </div>
+
+</body>
+</html>
