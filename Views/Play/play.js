@@ -110,13 +110,13 @@ function renderScore() {
   if(scorePerCent <20){
     emoji = "😞";
     message= "You need to study more!";
-  }else if(scorePerCent <40){
+  }else if(scorePerCent >=20 && scorePerCent <40){
     emoji = "😕";
     message= "Better luck next time!";
-  }else if(scorePerCent <60){
+  }else if(scorePerCent >=40 && scorePerCent <60){
     emoji = "😐";
     message= "Not bad!";
-  }else if(scorePerCent <80){
+  }else if(scorePerCent >=60 && scorePerCent <80){
     emoji = "🙂";
     message= "Good job!";
   }else{
